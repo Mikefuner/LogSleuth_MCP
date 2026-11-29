@@ -4,25 +4,94 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="773eb049-cbe4-4465-a385-8eea4ae707a6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/LogSleuth_MCP.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    <list default="true" id="773eb049-cbe4-4465-a385-8eea4ae707a6" name="Changes" comment="The body of the project is defined.">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Mikefuner"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Mikefuner/LogSleuth_MCP.git",
+    "accountId": "ce48de76-42ca-4e29-be95-ed0cb407adbe"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000036340257021" />
+      <entry key="MS500" value="1.0873640585688225" />
+      <entry key="S2" value="2.7473288868098638" />
+      <entry key="S5" value="6.327821620036406" />
+      <entry key="S10" value="9.201187919211886" />
+      <entry key="S30" value="12.115392008953078" />
+      <entry key="S60" value="13.148180601214937" />
+      <entry key="M2" value="15.551411803671959" />
+      <entry key="M5" value="26.71501445227386" />
+      <entry key="M10" value="38.40013604468873" />
+      <entry key="M15" value="44.33991956935011" />
+      <entry key="M30" value="51.74863152399456" />
+      <entry key="H1" value="56.1171164980044" />
+      <entry key="H2" value="58.49055213276107" />
+      <entry key="H4" value="59.72778756335657" />
+      <entry key="D1" value="60.78549315064788" />
+      <entry key="W1" value="60.96929507731536" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0015430617951877165" />
+      <entry key="MS500" value="0.3057972925722823" />
+      <entry key="S2" value="2.3347817260080164" />
+      <entry key="S5" value="6.116781398337554" />
+      <entry key="S10" value="9.084901032924945" />
+      <entry key="S30" value="12.073782176480094" />
+      <entry key="S60" value="13.126921693431001" />
+      <entry key="M2" value="15.5400584786309" />
+      <entry key="M5" value="26.708941073758048" />
+      <entry key="M10" value="38.396283316706686" />
+      <entry key="M15" value="44.33707380793675" />
+      <entry key="M30" value="51.74703557161416" />
+      <entry key="H1" value="56.1162674733184" />
+      <entry key="H2" value="58.49011375040188" />
+      <entry key="H4" value="59.72756475678434" />
+      <entry key="D1" value="60.7854555010669" />
+      <entry key="W1" value="60.96928968601489" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
@@ -39,7 +108,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
@@ -66,11 +135,24 @@
       <option name="presentableId" value="Default" />
       <updated>1795950113359</updated>
       <workItem from="1795950114360" duration="310000" />
-      <workItem from="1795950435081" duration="1106000" />
+      <workItem from="1795950435081" duration="1879000" />
     </task>
+    <task id="LOCAL-00001" summary="The body of the project is defined.">
+      <option name="closed" value="true" />
+      <created>1795951652700</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795951652700</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="The body of the project is defined." />
+    <option name="LAST_COMMIT_MESSAGE" value="The body of the project is defined." />
   </component>
 </project>
